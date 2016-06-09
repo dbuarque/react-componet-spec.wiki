@@ -19,12 +19,12 @@ The goal of this page is to describe how a React component should be specified f
 
 **Description:** `Which direction the layer contents should emanate from.`
 ***
-**Prop:** `align`
+**Prop:** `closer`
 
-**Type:** `string`
+**Type:** `true|false|{node}`
 
 **Possible Values:** `center|top|bottom|left|right`
 
-**Default Value:** `none`
+**Default Value:** `false`
 
-**Description:** `Which direction the layer contents should emanate from.`
+**Description:** `Adds a visible control to close the layer. If the caller provides a node, it is the caller's responsibility to listen to events from the node.`
