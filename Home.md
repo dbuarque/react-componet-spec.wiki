@@ -2,7 +2,7 @@
 
 The goal of this page is to describe how a React component should be specified for development.
 
-**Component Name:** <Layer/>
+**Component Name:** `<Layer/>`
 **Component Props:**
 
 Prop: align
