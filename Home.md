@@ -6,6 +6,8 @@ The goal of this page is to describe how a React component should be specified f
 
 **Component Description:** `A modal overlay, often containing a Form or any other child.`
 
+***
+
 **Component Props:**
 
 **Prop:** `align`
